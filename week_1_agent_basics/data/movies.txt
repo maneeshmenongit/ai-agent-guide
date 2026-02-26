@@ -1,0 +1,6 @@
+The MovieLens dataset contains information about movies, genres, and ratings.
+Toy Story is an animated film produced by Pixar.
+The most common genres are Drama, Comedy, and Action.
+Pixar's achievements after Toy Story include groundbreaking technological advancements in animation, numerous Academy Awards, and a long string of box office hits, with several films surpassing the $1 billion mark.
+Notable technical achievements include the realistic water in Finding Nemo, the complex fur in Monsters, Inc., and the advanced lighting and crowd simulation in The Incredibles.
+Many films have won the Best Animated Feature Oscar, and recent hits like Inside Out 2 and Incredibles 2 have been top earners.
